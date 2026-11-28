@@ -3,7 +3,7 @@
   "name": "Burger Club 2.0",
   "short_name": "Burger Club",
   "description": "Burger Club 2.0 Restaurant POS",
-  "start_url": "./BurgerClub2_Phase2_index.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
@@ -11,12 +11,12 @@
   "theme_color": "#101112",
   "icons": [
     {
-      "src": "logo.png",
+      "src": "./logo.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "logo.png",
+      "src": "./logo.png",
       "sizes": "512x512",
       "type": "image/png"
     }
